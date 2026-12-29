@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#090d16">
+  <title>AutoTyper — Built by Charan</title>
+  <meta name="description" content="Bluetooth Phone-to-PC AutoTyper built by Charan (Aurora student) for assignments, labs, and text typing. 100% safe, offline, and no PC software needed.">
+  <meta property="og:title" content="AutoTyper — Built by Charan">
+  <meta property="og:description" content="100% safe, offline Bluetooth AutoTyper for Android. Ideal for assignments, lab work, and typing text directly to your PC.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="glow glow-top"></div>
+    <div class="glow glow-bottom"></div>
+  </div>
+
+  <!-- Minimal Sticky Header -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="AutoTyper home">
+        <img class="brand-icon" src="favicon.svg" alt="AutoTyper app logo" width="38" height="38">
+        <span class="brand-text">
+          <span class="brand-name">AutoTyper</span>
+          <span class="brand-sub">Built by Charan</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Quick links">
+        <button type="button" class="nav-link-btn" data-open-gallery="setup">Quick Setup</button>
+        <button type="button" class="nav-link-btn" data-open-gallery="issues">Typing Issues</button>
+      </nav>
+
+      <a class="btn-nav-download" href="autotyper-charan.apk" download="autotyper-charan.apk" data-apk-download>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 18h16"/>
+        </svg>
+        <span>Download APK</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <div class="creator-pill">
+            <img class="aurora-badge" src="aurora-logo.png" alt="Aurora logo" width="22" height="22">
+            <span>Aurora Student Project &bull; 100% Safe &amp; Offline</span>
+          </div>
+
+          <h1 class="hero-title">
+            Phone to PC <span class="gradient-text">AutoTyper</span> over Bluetooth.
+          </h1>
+
+          <p class="hero-desc">
+            Hi, my name is <strong>Charan</strong>, an Aurora student. I built this app for students facing typing issues. It is <strong>100% safe</strong> with zero issues while using, works completely offline without any PC software, and is compatible for your <strong>assignments, labs, and any text typing work</strong>.
+          </p>
+
+          <div class="cta-row">
+            <a
+              id="downloadBtn"
+              class="btn-primary"
+              href="autotyper-charan.apk"
+              download="autotyper-charan.apk"
+              data-apk-download
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85a.637.637 0 0 0-.83.22l-1.88 3.24a11.43 11.43 0 0 0-8.94 0L5.65 5.67a.643.643 0 0 0-.87-.2c-.28.18-.37.54-.22.83L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/>
+              </svg>
+              <span>Download APK (121 KB)</span>
+            </a>
+
+            <button id="sharePageBtn" type="button" class="btn-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"/>
+              </svg>
+              <span>Share Link</span>
+            </button>
+          </div>
+
+          <div class="trust-strip">
+            <span class="trust-chip">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+              </svg>
+              100% Safe (No Internet Permission)
+            </span>
+            <span class="trust-chip">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+              </svg>
+              Assignments &amp; Labs Ready
+            </span>
+            <span class="trust-chip">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+              </svg>
+              Android 9+ &bull; Windows / Mac / Linux
+            </span>
+          </div>
+        </div>
+
+        <!-- Compact Live Preview -->
+        <div class="hero-right">
+          <div class="demo-shell" aria-label="AutoTyper Preview">
+            <div class="demo-topbar">
+              <div class="demo-brand-row">
+                <img class="demo-app-badge" src="favicon.svg" alt="AutoTyper app logo" width="28" height="28">
+                <span class="demo-app-title">AutoTyper</span>
+              </div>
+              <span class="status-pill">&#9679; CONNECTED</span>
+            </div>
+
+            <div class="demo-body">
+              <div class="demo-controls">
+                <div class="mode-switch" role="group" aria-label="Typing speed">
+                  <button id="modeBalancedBtn" type="button" class="mode-btn active" aria-pressed="true">Normal</button>
+                  <button id="modeFastBtn" type="button" class="mode-btn" aria-pressed="false">Fast</button>
+                </div>
+
+                <div class="sim-actions">
+                  <button id="simToggleBtn" type="button" class="sim-btn primary">Pause</button>
+                  <button id="simResetBtn" type="button" class="sim-btn">Reset</button>
+                </div>
+              </div>
+
+              <div class="sim-progress-box">
+                <div class="sim-stats-row">
+                  <span class="sim-stat-label">Typing on PC</span>
+                  <span id="simPercent" class="sim-stat-val">0%</span>
+                </div>
+                <div class="progress-track">
+                  <div id="simProgressBar" class="progress-fill"></div>
+                </div>
+              </div>
+
+              <div class="pc-editor">
+                <div class="pc-editor-head">
+                  <div class="dots" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <span>LabAssignment.java</span>
+                </div>
+                <pre class="pc-editor-pre"><code id="simTypedText"></code><span class="cursor-blink" aria-hidden="true"></span></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Setup & Typing Issues Visual Guides -->
+    <section class="guides-section">
+      <div class="container">
+        <div class="guides-grid">
+          <button type="button" class="guide-card" data-open-gallery="setup">
+            <div class="guide-card-top">
+              <div class="guide-icon blue" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                </svg>
+              </div>
+              <span class="guide-badge">7 Screenshots</span>
+            </div>
+            <h2 class="guide-title">Quick Setup</h2>
+            <p class="guide-desc">Step-by-step screenshots showing how to pair your phone and start typing on your PC.</p>
+            <span class="guide-cta">
+              <span>Quick Setup &mdash; Click here</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+              </svg>
+            </span>
+          </button>
+
+          <button type="button" class="guide-card" data-open-gallery="issues">
+            <div class="guide-card-top">
+              <div class="guide-icon green" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+              </div>
+              <span class="guide-badge">3 Screenshots</span>
+            </div>
+            <h2 class="guide-title">Typing Issues?</h2>
+            <p class="guide-desc">Facing slow typing or connection drops? View these 3 quick steps to clear old Bluetooth pairings.</p>
+            <span class="guide-cta">
+              <span>Typing Issues Fix &mdash; Click here</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+              </svg>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-copy">
+        <img src="favicon.svg" alt="" width="22" height="22" class="footer-logo" aria-hidden="true">
+        <span>Built by <strong>Charan</strong> (Aurora Student) &bull; 100% Safe &amp; Offline AutoTyper</span>
+      </div>
+
+      <div class="social-row" aria-label="Connect with Charan">
+        <a href="https://www.linkedin.com/in/charan-jeedimetla" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn" class="social-btn linkedin">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+          </svg>
+        </a>
+        <a href="https://github.com/JeedimetlaCharan704" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub" class="social-btn github">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.84 1.19 3.1 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+          </svg>
+        </a>
+        <a href="https://x.com/charan_builds" target="_blank" rel="noopener noreferrer" title="X (Twitter)" aria-label="X" class="social-btn x">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/charan_.exe_/" target="_blank" rel="noopener noreferrer" title="Instagram" aria-label="Instagram" class="social-btn instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Screenshot Lightbox -->
+  <div
+    id="lightbox"
+    class="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightboxTitle"
+    hidden
+  >
+    <div class="lightbox-header">
+      <div class="lightbox-tabs" role="tablist" aria-label="Screenshot guides">
+        <button id="tabSetup" type="button" class="lightbox-tab active" data-switch-gallery="setup">Quick Setup (7)</button>
+        <button id="tabIssues" type="button" class="lightbox-tab" data-switch-gallery="issues">Typing Issues (3)</button>
+      </div>
+
+      <div class="lightbox-header-right">
+        <span id="lightboxCounter" class="lightbox-counter">1 / 7</span>
+        <button id="lightboxClose" type="button" class="lightbox-close" aria-label="Close fullscreen viewer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="lightbox-stage">
+      <button id="lightboxPrev" type="button" class="lightbox-nav prev" aria-label="Previous screenshot">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+        </svg>
+      </button>
+
+      <div class="lightbox-frame">
+        <img id="lightboxImage" class="lightbox-img" src="" alt="">
+      </div>
+
+      <button id="lightboxNext" type="button" class="lightbox-nav next" aria-label="Next screenshot">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="lightbox-footer">
+      <p id="lightboxTitle" class="lightbox-caption"></p>
+      <div id="lightboxDots" class="lightbox-dots" aria-label="Slide selector"></div>
+    </div>
+  </div>
+
+  <!-- APK Download Modal -->
+  <div
+    id="downloadModal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+  >
+    <div class="modal-card">
+      <div class="modal-badge">
+        <img src="favicon.svg" alt="AutoTyper logo" width="28" height="28">
+      </div>
+      <h2 id="modalTitle" class="modal-title">Downloading autotyper-charan.apk</h2>
+      <p class="modal-sub">121 KB &bull; 100% Safe &amp; Offline &bull; Android 9+</p>
+
+      <div class="modal-box">
+        <strong>Quick install steps:</strong>
+        <ol>
+          <li>Open <code>autotyper-charan.apk</code> from your browser downloads.</li>
+          <li>Allow <strong>Install unknown apps</strong> if prompted.</li>
+          <li>Open AutoTyper, allow <strong>Nearby devices</strong>, and pair with your PC.</li>
+        </ol>
+      </div>
+
+      <div class="modal-actions">
+        <button id="openGuideFromModal" type="button" class="btn-secondary modal-btn-full">
+          View Quick Setup Screenshots
+        </button>
+        <button id="closeModalBtn" type="button" class="btn-modal-close">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
